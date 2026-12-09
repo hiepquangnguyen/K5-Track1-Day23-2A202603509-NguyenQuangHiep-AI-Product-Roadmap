@@ -102,13 +102,13 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Nhóm: <!-- Điền: tên hoặc số nhóm -->
-- Thành viên nhóm: <!-- Điền: chỉ họ tên, cách nhau bằng dấu ;. Làm một mình thì ghi tên mình -->
-- Repo làm chung của nhóm: <!-- Điền: link repo nhóm commit cuối buổi, hoặc ghi "làm một mình" -->
-- Sản phẩm AI của nhóm: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Nguyễn Quang Hiệp
+- Mã học viên: 2A202603509
+- Lớp: Track 1
+- Nhóm: làm một mình
+- Thành viên nhóm: Nguyễn Quang Hiệp
+- Repo làm chung của nhóm: làm một mình
+- Sản phẩm AI của nhóm: Ricons: Trợ lý AI cảnh báo sớm ngân sách giữa tháng và gợi ý 2-3 khoản cắt giảm chi tiêu không thiết yếu (không chạm tiền nhà, điện nước, thuốc men) cho nhân viên văn phòng trẻ.
 
 | Nhiệm vụ | File |
 |---|---|

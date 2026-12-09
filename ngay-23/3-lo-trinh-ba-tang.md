@@ -8,14 +8,14 @@
 
 | Dòng | Bây giờ (0–3 tháng) | Tiếp theo (3–6 tháng) | Sau này (6–12 tháng) |
 |---|---|---|---|
-| 1. Việc chính | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 2. Giả thuyết | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 3. Chỉ số và ngưỡng | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 4. Mức tự động | <!-- Điền: từ mức nào lên mức nào --> | <!-- Điền --> | <!-- Điền --> |
-| 5. Cổng đánh giá | <!-- Điền: chỉ số, ngưỡng, cỡ mẫu --> | <!-- Điền --> | <!-- Điền --> |
-| 6. Điều kiện cần | <!-- Điền: dữ liệu, hạ tầng, tuân thủ, con người --> | <!-- Điền --> | <!-- Điền --> |
-| 7. Căn cứ kinh tế | <!-- Điền: số từ CS9 và biên theo mức ở bảng C --> | <!-- Điền --> | <!-- Điền --> |
-| 8. Điều kiện dừng | <!-- Điền: NẾU [chỉ số] [không đạt/vượt ngưỡng] VÀO [ngày] THÌ [dừng / đổi hướng / lùi mức] --> | <!-- Điền --> | <!-- Điền --> |
+| 1. Việc chính | Hoàn thiện chuẩn hóa merchant VN và hậu kiểm số liệu (Việc 1); mở rộng bộ đề ≥ 200 ca và chạy thử thực địa (Việc 2); hồ sơ rủi ro Luật AI, đồng ý dữ liệu NĐ 356/2025 và khóa cứng user_id (Việc 3) | Cá nhân hóa khung giờ nhắc và ngưỡng cảnh báo theo hành vi phản hồi (Việc 4, Tự làm); tích hợp API OCR/VLM đọc ảnh và PDF sao kê (Việc 5, Mua) | Đồng bộ giao dịch thời gian thực qua Open Banking (Việc 6, Chờ) |
+| 2. Giả thuyết | Ta tin rằng chuẩn hóa merchant, hậu kiểm số liệu và hoàn tất bộ đề 200 ca kèm tuân thủ sẽ giúp cảnh báo sớm chính xác tuyệt đối và an toàn quyền riêng tư khi thử thật | Ta tin rằng gửi nhắc ngoài giờ làm việc và cho phép tải ảnh/PDF sao kê sẽ giảm bỏ app sau 1-3 tuần vì ngại nhập tay (14/159 review) và giảm bấm Tạm tắt | Ta tin rằng đồng bộ giao dịch tự động qua Open Banking sẽ giúp phát hiện chạm ngưỡng ngay khi phát sinh giao dịch mà không cần tải sao kê |
+| 3. Chỉ số và ngưỡng | Đúng số liệu = 100%, chuẩn hóa merchant ≥ 95%, bộ đề ≥ 200 ca (≥ 90% đạt), ≥ 15 phiên thử thật, chặn xem hộ = 100%, 0 lỗi thiết yếu | Tỷ lệ bấm Áp dụng gợi ý ≥ 35%, tỷ lệ Tạm tắt < 15%; OCR/VLM đọc đúng ≥ 95% số tiền và merchant trên ≥ 200 mẫu sao kê | Tỷ lệ đồng bộ thành công ≥ 98%, độ trễ < 5 phút trên ≥ 500 giao dịch |
+| 4. Mức tự động | Từ Mức 0 (100% QA duyệt) lên Mức 1 (40% QA duyệt) | Từ Mức 1 (40% QA duyệt) lên Mức 2 (10% QA duyệt) | Từ Mức 2 (10% QA duyệt) lên Mức 3 (4% vận hành kiểm mẫu) |
+| 5. Cổng đánh giá | Đạt ≥ 99% đúng số liệu, 0 lỗi cắt khoản thiết yếu và 0 lộ dữ liệu xem hộ trên ≥ 500 ca (lỗi thật < 0,6%), QA sửa < 15%; Trưởng sản phẩm xác nhận | Đạt 100% đúng số liệu sau hậu kiểm, ≥ 97% ca đạt chuẩn, 0 lỗi thiết yếu trên ≥ 1.000 ca (lỗi thật < 0,3%), Áp dụng ≥ 35%, Tạm tắt < 15%; Trưởng sản phẩm và Phụ trách tuân thủ xác nhận | Đạt ≥ 98% đạt chuẩn, 0 lỗi thiết yếu và 0 lộ dữ liệu trên ≥ 3.000 ca (lỗi thật < 0,1%), khiếu nại < 0,5%, Tạm tắt < 10%; Trưởng sản phẩm, Kỹ thuật và Tuân thủ xác nhận |
+| 6. Điều kiện cần | Dữ liệu: bộ đề ≥ 200 ca ẩn danh và từ điển merchant VN. Hạ tầng: lớp hậu kiểm, hàng chờ QA. Tuân thủ: nhãn AI (Điều 11), đồng ý dữ liệu (NĐ 356/2025), khóa cứng user_id. Con người: 1 QA trực hàng chờ, cài 5% ca sai mẫu | Dữ liệu: bộ đề hồi quy ≥ 500 ca và log hành vi người dùng thật. Hạ tầng: bảng giám sát, công tắc lùi Mức 1. Tuân thủ: duyệt hồ sơ rủi ro (Điều 9 Luật AI) | Khám phá: chỉ triển khai khi hạ tầng Open Banking VN hỗ trợ kết nối chính thức và có kiểm toán bảo mật ngân hàng |
+| 7. Căn cứ kinh tế | Chi phí model 38đ/phiên ($0,0015 ở Lượt 2 trong cost/cost-estimate.md); ở Mức 1 chi phí 2.138đ/phiên, biên 57% trên doanh thu ước lượng 5.000đ/phiên (giá trị giữ lại 280k-420k và 42 phút/tháng ở spec.md §2) | Mức 2 giảm duyệt còn 10% giúp chi phí còn 938đ/phiên, biên đạt 81% (vượt ngưỡng thương mại ≥ 60%) | Mức 3 giảm kiểm mẫu còn 4% giúp chi phí còn 698đ/phiên, biên 86%, cho phép mở rộng lên kịch bản cao 30.000 người ($147,49/tháng chi phí model) |
+| 8. Điều kiện dừng | NẾU tỷ lệ bấm Áp dụng gợi ý < 25%, hoặc tỷ lệ Tạm tắt > 25%, hoặc phát sinh ≥ 1 lỗi gợi ý cắt khoản thiết yếu hay lộ dữ liệu xem hộ VÀO ngày 90 (trên ≥ 200 phiên thử thật) THÌ dừng mở rộng sang Mức 2, lùi về Mức 0 và đổi hướng sửa quy tắc và cơ chế nhắc | Định hướng: quyết định đi tiếp hay dừng OCR/cá nhân hóa dựa trên biên Mức 2 ≥ 60% và mức sẵn sàng hạ tầng vào ngày 90 | Khám phá, không hứa ngày: chỉ mở lại khi đạt ≥ 1.000 người dùng hoạt động và có đối tác trung gian Open Banking đạt chuẩn; bỏ hẳn nếu chi phí API vượt 20% doanh thu |
 
-- Ngày giao của tầng Bây giờ: <!-- Điền: ví dụ "ngày 60", hoặc ngày cụ thể -->
-- Ngày ra quyết định của tầng Tiếp theo: <!-- Điền: ví dụ "ngày 90", hoặc ngày cụ thể -->
+- Ngày giao của tầng Bây giờ: ngày 90 (mốc trung gian: bộ đề ngày 30, chuẩn hóa merchant ngày 45, hồ sơ tuân thủ ngày 60)
+- Ngày ra quyết định của tầng Tiếp theo: ngày 90
